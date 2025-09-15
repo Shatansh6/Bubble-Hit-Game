@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  background-color: #1a1a40;
+  width: 100%;
+  height: 100%;
+}
+#panel {
+    margin-top: 10px;
+  width: 80%;
+  height: 90%;
+  background-color: #000000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+#ptop {
+  width: 100%;
+  height: 100px;
+  background-color: #617e79;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 0px 20%;
+}
+.elem {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.box {
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  font-weight: 600;
+  font-size: 25px;
+  border-radius: 5px;
+}
+.pbottom {
+  width: 100%;
+  height: calc(100%-100px);
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.bubble {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bolder;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  background-color: rgb(204, 50, 196);
+  margin: 10px;
+}
+.bubble:hover {
+  background-color: rgb(240, 30, 230);
+  cursor: pointer;
+  transform: scale(1.1); /* slightly bigger */
+
+
+}
+.pbottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.over {
+  margin-top: 150px;
+  width: 100%;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  color: hotpink;
+}
+.score {
+  color: white;
+  font-size: 50px;
+}
+#restartbtn {
+    width: 150px;
+  position: absolute;
+  bottom: 150px;   
+  padding: 10px;      
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, hotpink, deeppink);
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: all 0.3s ease;  /* smooth transition */
+}
+
+#restartbtn:hover {
+  transform: scale(1.1); /* slightly bigger */
+  background: linear-gradient(135deg, deeppink, hotpink);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+.start{
+    width: 150px;
+  position: absolute;
+  left: 565px;
+  bottom: 40px;   
+  padding: 10px;      
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #617e79,#304f4a);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: all 0.3s ease;  /* smooth transition */
+}
+.start:hover {
+  transform: scale(1.1); /* slightly bigger */
+  background: linear-gradient(135deg, deeppink, hotpink);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+  color:black;
+}
